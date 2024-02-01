@@ -1,1 +1,1 @@
-tuzlu = tuzlum
+tuzlu = 
